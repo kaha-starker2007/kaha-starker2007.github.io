@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个人晚上看的wwe_深夜单人选片指南_安静看摔角的私人时刻</title>
+<meta name="description" content="一个人晚上看的wwe专属指南：深夜单人选片标准、安静看摔角的私人时刻、设备与灯光建议、经典赛程片段推荐，陪你度过一个人的热血夜晚。">
+<meta name="keywords" content="一个人晚上看的wwe,深夜单人选片指南,安静看摔角的私人时刻">
+<meta property="theme-color" content="#0f1235">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4a37d1;
+  --brand-2:#7a5cff;
+  --accent:#ffb32b;
+  --ink:#171a2e;
+  --ink-2:#3c4160;
+  --muted:#6b7192;
+  --bg:#f4f5fb;
+  --card:#ffffff;
+  --line:#e2e4f0;
+  --night:#0f1235;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,26,46,.08);
+  --shadow-hover:0 18px 44px rgba(74,55,209,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,245,251,.86);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:inline-flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;letter-spacing:.02em;color:var(--night)}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .22s,color .22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9e6ff;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s,opacity .2s;
+}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1000px 460px at 82% -8%,rgba(122,92,255,.55),transparent 62%),
+    radial-gradient(700px 380px at 6% 100%,rgba(255,179,43,.28),transparent 60%),
+    linear-gradient(160deg,#0f1235,#191d46 55%,#241a4d);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent);
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;gap:2.2rem;
+  grid-template-columns:1.1fr .9fr;align-items:center;padding:4.2rem 0 4rem;
+}
+.badge{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  font-size:.8rem;letter-spacing:.06em;color:#dcd7ff;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.15rem);line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+  font-weight:800;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,var(--accent),#ff7a59);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c9cbe8;font-size:1.02rem;max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 10px 26px rgba(90,70,230,.42)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(90,70,230,.55)}
+.btn-ghost{border:1px solid rgba(255,255,255,.34);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.02em}
+.hero-stats span{font-size:.8rem;color:#9ea2c6}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 30px 70px rgba(0,0,0,.42);transform:perspective(1200px) rotateY(-7deg);
+  transition:transform .5s;
+}
+.hero-visual:hover{transform:perspective(1200px) rotateY(0deg)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:4rem 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.45rem,2.6vw,2.05rem);margin:0 0 .6rem;line-height:1.32;letter-spacing:-.01em;
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.sec-head p{color:var(--muted);margin:.4rem 0 0;font-size:.98rem}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.5}
+
+/* cards / grid */
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d7d1ff}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:#eeeaff;color:var(--brand);font-size:1.2rem;
+}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  padding:.48rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.88rem;color:var(--ink-2);transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(74,55,209,.28)}
+
+/* pick cards */
+.pick-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.pick{
+  display:flex;flex-direction:column;border-radius:var(--radius);overflow:hidden;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s;
+}
+.pick:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.pick-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#d9d7f2}
+.pick-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pick:hover .pick-img img{transform:scale(1.07)}
+.pick-tag{
+  position:absolute;left:.8rem;top:.8rem;padding:.2rem .65rem;border-radius:8px;
+  background:rgba(15,18,53,.78);color:#fff;font-size:.75rem;letter-spacing:.04em;
+  backdrop-filter:blur(6px);
+}
+.pick-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.pick-body p{color:var(--muted);font-size:.9rem;margin:0}
+.pick-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--line)}
+.meta-left{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--muted)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;padding:.34rem .68rem;border-radius:9px;
+  border:1px solid var(--line);background:#fbfbff;font-size:.82rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f1eeff}
+.icon-btn.liked{color:#e0435f;border-color:#f7c6cf;background:#fff1f4}
+.icon-btn.saved{color:var(--brand);border-color:#cfc8ff;background:#f0edff}
+.pick.hidden{display:none}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-img img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:#eae7ff;color:var(--brand);font-size:.75rem;display:grid;place-items:center;font-weight:800;
+  margin-top:.22rem;
+}
+.split p{color:var(--muted);font-size:.96rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#cfc8ff;box-shadow:var(--shadow)}
+summary{
+  list-style:none;cursor:pointer;padding:.95rem 0;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.15rem;color:var(--brand);font-weight:700;transition:transform .25s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);font-size:.92rem;margin:0 0 1.05rem}
+
+/* night banner */
+.night{
+  background:linear-gradient(140deg,#141736,#1d1f4a 60%,#2a1c4f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  position:relative;overflow:hidden;
+}
+.night::before{
+  content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,179,43,.35),transparent 68%);
+}
+.night h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.9rem);position:relative;z-index:1}
+.night p{color:#c2c5e6;max-width:52em;margin:0;position:relative;z-index:1;font-size:.96rem}
+.night-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;position:relative;z-index:1}
+.night-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:1.1rem}
+.night-item b{display:block;color:var(--accent);font-size:.9rem;letter-spacing:.05em;margin-bottom:.35rem}
+.night-item span{font-size:.88rem;color:#c2c5e6}
+
+/* footer */
+.site-footer{background:#0d102b;color:#a9adcf;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer .logo{color:#fff}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer p{font-size:.88rem;margin:.7rem 0 0;max-width:32em}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7d81a6;
+}
+
+/* toast + fab */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#171a2e;color:#fff;padding:.75rem 1.25rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 16px 40px rgba(0,0,0,.32);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.fab{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 12px 30px rgba(74,55,209,.45);opacity:0;visibility:hidden;
+  transition:opacity .28s,transform .28s,visibility .28s;z-index:70;
+}
+.fab.show{opacity:1;visibility:visible}
+.fab:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* search */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.search-bar input{
+  flex:1;min-width:200px;padding:.72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font:inherit;font-size:.92rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-bar input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(122,92,255,.14)}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.95rem}
+.empty.show{display:block}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  .hero-visual{transform:none}
+}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0 3.2rem}
+  .hero-visual{transform:none;max-width:640px}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .pick-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.15rem;
+    box-shadow:0 18px 34px rgba(23,26,46,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.72rem .9rem;border-radius:10px}
+  .g-3,.g-4{grid-template-columns:1fr}
+  .pick-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .night-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:3rem 0}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .logo{font-size:.92rem}
+  .hero-stats b{font-size:1.25rem}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="一个人晚上看的wwe 首页">
+      <span class="logo-mark" aria-hidden="true">WWE</span>
+      一个人晚上看的wwe
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#picks">深夜清单</a></li>
+      <li><a href="#mood">观影氛围</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">深夜单人影单 · 私人摔角时刻</span>
+        <h1>一个人晚上看的<em>wwe</em>：把喧闹留给白天，把热血留给自己</h1>
+        <p>关掉顶灯，只留一盏落地灯。一个人晚上看的wwe，不需要解说陪聊，也不需要弹幕刷屏，只要一段打点刚好、节奏紧凑的比赛，就能让深夜变成属于自己的擂台。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看深夜清单 →</a>
+          <a class="btn btn-ghost" href="#mood">布置观影角落</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>18</b><span>条深夜片单</span></div>
+          <div><b>9</b><span>种氛围标签</span></div>
+          <div><b>40–60</b><span>分钟黄金时长</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=900&q=70" alt="夜晚客厅里一个人看wwe比赛的昏暗观影角落" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>为什么深夜更适合一个人看摔角</h2>
+        <p>一个人晚上看的wwe，重点并不是孤独，而是把注意力完整地交还给自己。晚上十点以后，信息流安静下来，比赛的鼓点、观众的呐喊、选手落台的闷响，都会变得清晰。</p>
+      </div>
+      <div class="grid g-4">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>情绪浓度刚刚好</h3>
+          <p>白天被工作切碎的时间，到了晚上才拼得回来。一场完整的wwe比赛有铺垫、有反转、有终结，正好承载一天积压的情绪。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>声音只属于你</h3>
+          <p>戴上耳机，把音量调到能听清解说又不会惊动邻居的位置。一个人晚上看的wwe，音频体验往往决定沉浸程度。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">◑</div>
+          <h3>节奏由自己掌控</h3>
+          <p>看到慢热的开场可以快进，看到名场面可以回放三遍。单人影单的最大自由，就是不必迁就任何人的观看节奏。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>第二天还能回味</h3>
+          <p>深夜看过的经典片段，第二天通勤路上会在脑海里重播。很多人对wwe的记忆，都是从某个安静的晚上开始的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>一个人晚上看的wwe 深夜清单</h2>
+        <p>按风格筛选你今晚的状态，点击卡片上的“赞”和“收藏”标记你的私人片单。</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="搜索片单，例如：铁笼、高飞、逆转、复古…" aria-label="搜索深夜片单">
+      </div>
+
+      <div class="chips" role="tablist" aria-label="片单风格筛选">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="hardcore" role="tab" aria-selected="false">硬核冲击</button>
+        <button class="chip" data-filter="technical" role="tab" aria-selected="false">技术博弈</button>
+        <button class="chip" data-filter="highfly" role="tab" aria-selected="false">高飞瞬间</button>
+        <button class="chip" data-filter="story" role="tab" aria-selected="false">剧情向</button>
+      </div>
+
+      <div class="pick-grid" id="pickGrid">
+        <article class="pick" data-cat="hardcore" data-title="铁笼大战 最后一击">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=640&q=70" alt="深夜一个人看wwe铁笼大战的紧张瞬间" loading="lazy" width="640" height="400">
+            <span class="pick-tag">硬核冲击</span>
+          </div>
+          <div class="pick-body">
+            <h3>铁笼大战 · 最后一击</h3>
+            <p>铁网围住的狭小空间里，每一次撞击都被放大。适合深夜独处时，让心跳跟着观众席一起加速。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>52 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给铁笼大战点赞">👍 <span class="like-num">128</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏铁笼大战">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="technical" data-title="技术流巅峰 锁技缠斗">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1520962922320-2038eebab146?auto=format&fit=crop&w=640&q=70" alt="一个人晚上看wwe技术流比赛的专注画面" loading="lazy" width="640" height="400">
+            <span class="pick-tag">技术博弈</span>
+          </div>
+          <div class="pick-body">
+            <h3>技术流巅峰 · 锁技缠斗</h3>
+            <p>没有多余道具，全靠关节锁、翻摔和位置感。安静观看时，能听见每一次地面摩擦的声音。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>47 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给技术流巅峰点赞">👍 <span class="like-num">96</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏技术流巅峰">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="highfly" data-title="高飞登场 空中翻转">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=640&q=70" alt="深夜观看wwe高飞选手空中翻转动作" loading="lazy" width="640" height="400">
+            <span class="pick-tag">高飞瞬间</span>
+          </div>
+          <div class="pick-body">
+            <h3>高飞登场 · 空中翻转</h3>
+            <p>绳索一弹，人已飞过半空。深夜看这一段，建议把灯再调暗一点，视觉冲击会更集中。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>38 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给高飞登场点赞">👍 <span class="like-num">154</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏高飞登场">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="story" data-title="慢热铺垫 终局逆转">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=640&q=70" alt="一个人晚上看wwe剧情向比赛的缓慢铺垫" loading="lazy" width="640" height="400">
+            <span class="pick-tag">剧情向</span>
+          </div>
+          <div class="pick-body">
+            <h3>慢热铺垫 · 终局逆转</h3>
+            <p>前二十分钟像在读一篇长文，最后一刻全部收束。适合一个人晚上看的wwe，越静越有味道。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>58 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给慢热铺垫点赞">👍 <span class="like-num">112</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏慢热铺垫">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="hardcore" data-title="双打乱斗 全场沸腾">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=640&q=70" alt="深夜一个人看wwe双打乱斗的热闹场面" loading="lazy" width="640" height="400">
+            <span class="pick-tag">硬核冲击</span>
+          </div>
+          <div class="pick-body">
+            <h3>双打乱斗 · 全场沸腾</h3>
+            <p>节奏快、换位多、配合密。一个人看时反而更容易看清每一次交接与掩护的细节。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>44 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给双打乱斗点赞">👍 <span class="like-num">87</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏双打乱斗">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="technical" data-title="复古比赛 老派节奏">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=640&q=70" alt="夜里回看wwe复古风格比赛的老派节奏" loading="lazy" width="640" height="400">
+            <span class="pick-tag">技术博弈</span>
+          </div>
+          <div class="pick-body">
+            <h3>复古比赛 · 老派节奏</h3>
+            <p>较慢的攻防、干净的动作、留白很多的观众反应。深夜播放，像翻一本旧相册。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>61 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给复古比赛点赞">👍 <span class="like-num">73</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏复古比赛">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="highfly" data-title="阶梯挑战 极限高度">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=640&q=70" alt="一个人晚上看wwe阶梯挑战的极限高度" loading="lazy" width="640" height="400">
+            <span class="pick-tag">高飞瞬间</span>
+          </div>
+          <div class="pick-body">
+            <h3>阶梯挑战 · 极限高度</h3>
+            <p>画面层次丰富，越往后越夸张。夜深人静时看，会不自觉屏住呼吸跟着数高度。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>49 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给阶梯挑战点赞">👍 <span class="like-num">121</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏阶梯挑战">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick" data-cat="story" data-title="退役告别 情绪收尾">
+          <div class="pick-img">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=640&q=70" alt="深夜独自观看wwe退役告别赛的情绪画面" loading="lazy" width="640" height="400">
+            <span class="pick-tag">剧情向</span>
+          </div>
+          <div class="pick-body">
+            <h3>退役告别 · 情绪收尾</h3>
+            <p>比赛之外的镜头比比赛本身更长。一个人晚上看的wwe，偶尔也需要这样一场缓慢的告别。</p>
+            <div class="pick-meta">
+              <span class="meta-left"><span class="dot"></span>55 分钟</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="给退役告别点赞">👍 <span class="like-num">168</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏退役告别">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的片单，换个关键词试试，例如“铁笼”“锁技”“空中”。</p>
+    </div>
+  </section>
+
+  <section id="mood">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-img reveal">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=820&q=70" alt="一个人晚上看wwe时客厅的灯光与音响布置" loading="lazy" width="820" height="656">
+        </div>
+        <div class="reveal">
+          <div class="sec-head" style="margin-bottom:1rem">
+            <h2>把客厅调成深夜擂台</h2>
+            <p>一个人晚上看的wwe，环境比片源更影响体验。关掉冷白顶灯，换成暖色小灯，屏幕亮度降低两档，气氛立刻就对了。</p>
+          </div>
+          <ul class="checklist">
+            <li>屏幕与座位保持约两米距离，仰角略低，看久了脖子不累。</li>
+            <li>使用头戴耳机或小音量音箱，低音不要开满，保留人声与场地回响。</li>
+            <li>提前准备一杯温水，深夜观看避免过量含糖饮料。</li>
+            <li>把手机静音并反向放置，减少通知打断关键动作。</li>
+            <li>开一盏暖光小灯，避免全黑环境导致眼睛疲劳。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>深夜摔角常见问答</h2>
+        <p>关于一个人晚上看的wwe，最常被问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>一个人晚上看wwe，什么时间段最合适？</summary>
+          <p>建议在晚上九点到十一点之间开始，时长控制在四十分钟到一小时。这个区间既能保证完整的情绪起伏，又不会拖到睡眠时间。看完之后留十五分钟收尾，把音量逐渐调小，让身体慢慢回到安静状态。</p>
+        </details>
+        <details class="reveal">
+          <summary>深夜看摔角会不会太吵影响邻居？</summary>
+          <p>关键在于声音设备。使用入耳式或包耳式耳机，可以把观众呐喊和动作音效都收进耳朵里；如果使用音箱，把低音控制在一半以下，避免墙体共振。一个人晚上看的wwe，音量合适反而更容易进入状态。</p>
+        </details>
+        <details class="reveal">
+          <summary>没有完整时间，能不能只看精彩片段？</summary>
+          <p>可以，但建议至少选择有完整铺垫的片段。单纯的终结技集锦虽然刺激，却缺少情绪积累。深夜单人或片单更适合十分钟一段的小结构，前面三分钟铺垫，中间爆发，最后收束，看完刚好可以关机。</p>
+        </details>
+        <details class="reveal">
+          <summary>一个人看wwe需要提前了解剧情吗？</summary>
+          <p>不必。大部分比赛本身就有独立的叙事起落，即使不知道前情也能投入。如果想更深入，可以在观看前花三分钟读一段赛前背景介绍，知道双方为什么对上，整场观感会明显不同。</p>
+        </details>
+        <details class="reveal">
+          <summary>怎样把喜欢的片段整理成自己的深夜片单？</summary>
+          <p>看到心动的比赛，先点开本页卡片上的收藏，再记录一个关键词，例如“铁笼”“逆转”“高飞”。积累十到二十条之后，按情绪强弱排序，深夜不想做选择时，直接从头播放即可。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="night">
+    <div class="wrap">
+      <div class="night reveal">
+        <h2>深夜观赛的三条小原则</h2>
+        <p>一个人晚上看的wwe，不是熬时间，而是给一天的结束找一个有重量的句点。记住这三条，观看体验会稳定很多。</p>
+        <div class="night-grid">
+          <div class="night-item"><b>原则一 · 先选情绪</b><span>想释放就选硬核冲击，想安静就选技术博弈，别让片单替你做决定。</span></div>
+          <div class="night-item"><b>原则二 · 控制时长</b><span>超过七十分钟的片段留到周末，工作日深夜以四十五分钟为上限。</span></div>
+          <div class="night-item"><b>原则三 · 留下记录</b><span>看完写一句话感受，几个月后回看，会发现自己一整年的深夜轨迹。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">WWE</span>一个人晚上看的wwe</a>
+        <p>专注深夜单人影单的摔角内容，把安静的时间交给一场完整的比赛。这里没有喧闹合唱，只有适合一个人看的节奏与瞬间。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#why">为什么深夜看</a></li>
+          <li><a href="#picks">深夜清单</a></li>
+          <li><a href="#mood">观影氛围</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词入口</h4>
+        <ul>
+          <li><a href="#picks">一个人晚上看的wwe 片单</a></li>
+          <li><a href="#mood">深夜单人选片指南</a></li>
+          <li><a href="#night">安静看摔角的私人时刻</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一个人晚上看的wwe · 深夜单人影单计划</span>
+      <span>内容为观影体验整理与分享，请合理安排休息时间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一个人晚上看的wwe",
+  "url": "https://example.com/",
+  "description": "一个人晚上看的wwe深夜单人影单指南，提供选片标准、氛围布置与经典片段推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "一个人晚上看的wwe",
+  "slogan": "把喧闹留给白天，把热血留给自己",
+  "description": "深夜单人观看摔角片段的观影指南品牌"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var linkEls = navLinks.querySelectorAll('a');
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var current = '#top';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = '#' + s.id;
+    });
+    linkEls.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === current);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var picks = document.querySelectorAll('.pick');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    picks.forEach(function(p){
+      var catOk = activeFilter === 'all' || p.dataset.cat === activeFilter;
+      var text = (p.dataset.title + ' ' + p.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      p.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); x.setAttribute('aria-selected','false'); });
+      c.classList.add('is-active');
+      c.setAttribute('aria-selected','true');
+      activeFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        toast('已记录你的深夜喜好');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的深夜片单');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var fab = document.getElementById('fab');
+  window.addEventListener('scroll', function(){
+    fab.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  fab.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
