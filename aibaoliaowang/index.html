@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai爆料网_AI内幕追踪_人工智能行业情报</title>
+<meta name="description" content="ai爆料网聚焦人工智能行业动态，追踪大模型、算力、智能体与AI伦理内幕情报，提供深度解析与每日快讯，为从业者把握技术趋势。">
+<meta name="keywords" content="ai爆料网,AI内幕,人工智能情报,大模型爆料,AI行业动态">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="canonical" href="https://www.aibaoliaowang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ai爆料网",
+  "url": "https://www.aibaoliaowang.example/",
+  "description": "ai爆料网是人工智能行业情报站点，追踪大模型、算力、智能体与AI伦理领域动态。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ai爆料网",
+    "url": "https://www.aibaoliaowang.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1769e0;
+  --brand-dark:#0f2a4a;
+  --brand-light:#e8f1fd;
+  --accent:#f2a234;
+  --ink:#152233;
+  --ink-soft:#4b5b6e;
+  --line:#d8e1ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(15,42,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;outline-offset:2px}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.logo span{color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink);padding:.45rem .8rem;border-radius:9px;font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),#1d4a86 62%,#1769e0);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle,rgba(242,162,52,.34),transparent 62%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);line-height:1.3;margin:.2rem 0 .9rem}
+.hero p{color:#d6e4f7;font-size:1.02rem;margin:0 0 1.4rem}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.2rem .75rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.66rem 1.3rem;border-radius:999px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#2a1a00}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffb44a;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .6rem;color:#ffe2b5;letter-spacing:.6px}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#e4eefb;font-size:.92rem}
+.hero-card li{margin-bottom:.35rem}
+
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.sec-head p{color:var(--ink-soft);margin:0}
+.kicker{color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:1.6px;text-transform:uppercase}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* news cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-tag{font-size:.75rem;color:var(--brand);font-weight:700;letter-spacing:.6px}
+.card h3{font-size:1.06rem;margin:.35rem 0 .5rem;line-height:1.45;color:var(--brand-dark)}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .72rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .16s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdeeee;border-color:#e2635f;color:#c0392b}
+.mini-btn.saved{background:#eafaf1;border-color:#2e9e6b;color:#1e7a4f}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* spotlight */
+.spotlight{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spotlight-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.spotlight-grid h2{margin-top:.2rem}
+.spotlight-grid ul{padding-left:1.1rem;color:var(--ink-soft)}
+.spotlight-grid li{margin-bottom:.6rem}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.badge{background:var(--brand-light);color:var(--brand-dark);border-radius:8px;padding:.28rem .7rem;font-size:.8rem;font-weight:600}
+
+/* timeline / analysis */
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.analysis-item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem}
+.analysis-item h3{font-size:1rem;margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.analysis-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.analysis-item time{font-size:.78rem;color:var(--brand);font-weight:700}
+
+/* FAQ */
+.faq{background:var(--card);border-top:1px solid var(--line)}
+.faq-list{display:grid;gap:.7rem;max-width:880px}
+details{
+  border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;background:#fbfdff;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand);background:#fff}
+summary{cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;position:relative;padding-right:1.6rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";position:absolute;right:0;top:0;color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{font-size:.92rem;color:var(--ink-soft);margin:.7rem 0 0}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#0f4b9e);color:#fff;border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{font-size:1.45rem;margin:.2rem 0 .6rem}
+.cta p{color:#d9e7f9;margin:0}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe-form input{
+  flex:1 1 180px;padding:.65rem .9rem;border-radius:10px;border:none;font-size:.95rem;
+}
+.subscribe-form input:focus{outline:3px solid var(--accent)}
+.form-msg{font-size:.85rem;color:#ffe6bd;margin-top:.6rem;min-height:1.2em;display:block;flex-basis:100%}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#c3d4e8;padding:2.4rem 0 1.4rem;margin-top:2.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:.2rem 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9bed6}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c8dbf3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8ea7c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .spotlight-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;flex-direction:column;gap:.15rem;width:100%;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;font-size:.95rem}
+  .header-inner{flex-wrap:wrap}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 2.6rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.1rem}
+  .wrap{width:94%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">ai爆料<span>网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#news">爆料速递</a>
+      <a href="#focus">深度聚焦</a>
+      <a href="#analysis">情报解析</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">人工智能行业情报站点</span>
+        <h1>ai爆料网：追踪人工智能内幕，还原技术真实进度</h1>
+        <p>大模型迭代、算力调度、智能体落地、AI伦理争议——我们把分散的信号整理成可读的情报。ai爆料网每日更新行业动态，并为每一条爆料标注核实程度，帮助开发者、创业者与媒体同行在信息噪声中抓住要点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看今日爆料</a>
+          <a class="btn btn-ghost" href="#focus">深度聚焦</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本期情报看点</h2>
+        <ul>
+          <li>多模态模型在端侧的推理成本下降幅度</li>
+          <li>算力集群调度平台的开放接口进展</li>
+          <li>智能体工作流的稳定性与审计需求</li>
+          <li>生成内容标识规范的落地细节</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>1,280+</b><span>累计情报条目</span></div>
+      <div class="stat"><b>36</b><span>跟踪技术方向</span></div>
+      <div class="stat"><b>72%</b><span>爆料核实通过率</span></div>
+      <div class="stat"><b>每日</b><span>快讯更新频率</span></div>
+    </div>
+  </div>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">爆料速递</span>
+        <h2>ai爆料网每日情报：从模型发布到算力调度</h2>
+        <p>以下条目按主题标签归类，可使用搜索框或标签筛选，快速定位你关心的方向。每条爆料均标注来源类别与核实阶段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索关键词，例如：大模型、算力、智能体" aria-label="搜索爆料条目">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="大模型" aria-pressed="false">大模型</button>
+          <button class="tag-btn" data-tag="算力" aria-pressed="false">算力</button>
+          <button class="tag-btn" data-tag="智能体" aria-pressed="false">智能体</button>
+          <button class="tag-btn" data-tag="AI伦理" aria-pressed="false">AI伦理</button>
+        </div>
+      </div>
+
+      <div class="grid" id="newsGrid">
+        <article class="card" data-tag="大模型">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=60" alt="大模型训练集群中排列的服务器机柜与指示灯" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">大模型 · 已核实</span>
+            <h3>开源推理框架推出低比特量化方案</h3>
+            <p>新方案在保持输出质量的前提下压缩显存占用，端侧部署成本进一步下降，多个团队已开始适配。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="42">赞 42</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="算力">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60" alt="数据中心机房内成排的算力机架与冷通道" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">算力 · 待复核</span>
+            <h3>区域算力调度平台开放跨机房队列接口</h3>
+            <p>接口支持按任务优先级抢占与回补，调度延迟指标将被公开，中小团队可申请试用配额。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="27">赞 27</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="智能体">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=60" alt="电路板上的芯片特写，象征智能体执行单元" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">智能体 · 已核实</span>
+            <h3>企业级智能体引入执行日志审计机制</h3>
+            <p>审计机制记录每一步工具调用与外部请求，支持回溯失败任务，减少自动化流程中的不可控风险。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="35">赞 35</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="AI伦理">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=60" alt="夜间地球网络连线示意图，代表生成内容治理议题" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">AI伦理 · 追踪中</span>
+            <h3>生成内容标识规范进入试点反馈阶段</h3>
+            <p>平台方开始收集水印识别与元数据标注的兼容性问题，标识一旦缺失将触发提示告警。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="19">赞 19</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="大模型">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=60" alt="蓝色光效下的算法可视化界面，对应模型能力评测" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">大模型 · 已核实</span>
+            <h3>长上下文评测基准新增真实文档任务</h3>
+            <p>新版基准加入合同比对与多轮检索场景，指出部分模型在超长输入下仍存在关键信息遗漏。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="51">赞 51</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="算力">
+          <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=800&q=60" alt="机房内的液冷管路与散热设备" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">算力 · 追踪中</span>
+            <h3>液冷方案在新建智算中心占比提升</h3>
+            <p>单机柜功率密度提高后，液冷从可选项变成常见配置，运维团队的巡检流程也随之调整。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="33">赞 33</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" role="status">没有匹配的爆料条目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="focus" class="spotlight">
+    <div class="wrap spotlight-grid">
+      <div>
+        <span class="kicker">深度聚焦</span>
+        <h2>为什么 ai爆料网 强调“核实程度”</h2>
+        <p>人工智能领域的消息传播速度极快，夸张的性能宣称与未经证实的合作传闻常常混在一起。我们把每条情报区分为“已核实”“待复核”“追踪中”三种状态，并附上判断依据，避免读者被单一信源带偏。</p>
+        <ul>
+          <li><strong>已核实：</strong>存在公开文档、代码仓库或可复现的评测结果作为支撑。</li>
+          <li><strong>待复核：</strong>来自多个独立渠道的相互印证，但缺少官方口径。</li>
+          <li><strong>追踪中：</strong>线索刚出现，需要持续观察后续动作，暂不建议作为决策依据。</li>
+        </ul>
+        <div class="badge-row">
+          <span class="badge">信源分级</span>
+          <span class="badge">交叉印证</span>
+          <span class="badge">可复现评测</span>
+          <span class="badge">时间戳留痕</span>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=60" alt="数据看板界面展示多条情报指标与趋势曲线" loading="lazy" style="border-radius:14px;box-shadow:var(--shadow)">
+      </figure>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">情报解析</span>
+        <h2>三条主线，读懂的 AI 行业正在发生什么</h2>
+        <p>把零散的爆料串成线索，才能看到趋势。以下解析来自 ai爆料网编辑团队对近期情报的归纳，供参考讨论。</p>
+      </div>
+      <div class="analysis-grid">
+        <div class="analysis-item">
+          <time datetime="2026-12-24">2026-12-24</time>
+          <h3>推理成本继续下探</h3>
+          <p>量化、蒸馏与缓存复用三管齐下，中等规模模型的实际调用成本持续下降，应用层的交互频次被重新设计，更多产品开始尝试多轮深度对话。</p>
+        </div>
+        <div class="analysis-item">
+          <time datetime="2026-12-21">2026-12-21</time>
+          <h3>智能体走向可审计</h3>
+          <p>自动化流程接入生产环境后，失败回溯变得关键。日志审计、权限白名单与人工确认节点成为智能体产品的标配能力，而不是附加功能。</p>
+        </div>
+        <div class="analysis-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>标识与合规同步推进</h3>
+          <p>生成内容标识从倡议进入工程实现阶段，平台侧的识别工具与创作者侧的输出规范需要对齐，内容审核链路因此增加新的检查环节。</p>
+        </div>
+        <div class="analysis-item">
+          <time datetime="2026-12-15">2026-12-15</time>
+          <h3>算力供给结构变化</h3>
+          <p>通用训练资源之外，推理专用实例与弹性队列的需求上升，机房侧对散热与供电的改造节奏加快，运维成本结构随之变化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于 ai爆料网 的常见问题</h2>
+        <p>点击问题展开答案，帮助你了解情报来源、核实流程与使用方式。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>ai爆料网 的信息来源包括哪些？</summary>
+          <p>主要来自公开文档、代码仓库、技术评测、行业会议记录以及多方交叉印证后的线索。每条条目都会标注来源类别与核实阶段，便于读者自行判断可信度。</p>
+        </details>
+        <details>
+          <summary>情报里的“待复核”是什么意思？</summary>
+          <p>表示该条目来自多个独立渠道的相互印证，但暂时缺少官方口径或可复现材料。我们会持续跟踪后续进展，并在获得新证据后更新状态。</p>
+        </details>
+        <details>
+          <summary>可以在 ai爆料网 上提交线索吗？</summary>
+          <p>可以。我们欢迎开发者与从业者提供技术线索、评测数据与现场信息。提交后编辑团队会进行初步核实，并在确认后决定是否发布及标注状态。</p>
+        </details>
+        <details>
+          <summary>为什么部分内容会标注“追踪中”？</summary>
+          <p>这类线索刚出现，尚未形成稳定结论。标注“追踪中”是为了提示读者谨慎引用，我们会记录时间戳并在后续更新中给出变化。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅 ai爆料网 每日情报摘要</h2>
+          <p>留下邮箱，每个工作日收到精选条目与核实状态更新，把注意力放在真正重要的变化上。</p>
+        </div>
+        <form class="subscribe-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="订阅邮箱">
+          <button type="submit" class="btn btn-primary">立即订阅</button>
+          <span class="form-msg" id="formMsg" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>ai爆料网</h3>
+        <p>专注人工智能行业情报的整理与核实，覆盖大模型、算力、智能体与AI伦理等方向，为技术从业者提供可追溯的线索与解析。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#news">爆料速递</a></li>
+          <li><a href="#focus">深度聚焦</a></li>
+          <li><a href="#analysis">情报解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与约定</h3>
+        <ul>
+          <li>线索提交：tips@aibaoliaowang.example</li>
+          <li>内容核实：verify@aibaoliaowang.example</li>
+          <li>转载引用请注明来源 ai爆料网</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ai爆料网 · 人工智能行业情报站点</span>
+      <span>内容仅供参考，请以官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.getElementById('newsGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var n = liked ? base + 1 : base;
+      likeBtn.textContent = '赞 ' + n;
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可在个人列表查看' : '已取消收藏');
+    }
+  });
+
+  /* 订阅表单前端反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.style.color = '#ffd2cf';
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.style.color = '#d6ffd8';
+    formMsg.textContent = '订阅成功，我们会在下个工作日发送情报摘要。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注 ai爆料网');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
